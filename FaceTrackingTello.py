@@ -24,6 +24,6 @@ while True:
     pError = trackFace(myDrone,info,w,pid,pError)
     #print(info[0][0])
     cv2.imshow('Image',img)
-    if cv2.waitKey(1) & amp; 0xFF == ord('s'):
+    if cv2.waitKey(1) & 0xFF == ord('s'):
         myDrone.land()
         break
